@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+      <link rel="stylesheet" href="css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+       <link rel="stylesheet" href="css/all.css">
+     <link rel="stylesheet" href="css/style.css">
+    <title>project3</title>
+</head>
+<body>
+  <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+    <div class="container-fluid">
+      
+      <!-- Brand -->
+      <a class="navbar-brand text-light" href="#">
+        <img src="images/logo.png" alt="" width="70" height="44" class="d-inline-block align-text-center">
+        Oishi Sushi
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar content -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 border-start border-warning ps-2">
+
+          <li class="nav-item">
+            <a class="nav-link frist focus-ring focus-ring-warning text-light rounded py-2 px-3 mx-2" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link focus-ring focus-ring-warning rounded text-light py-2 px-3 mx-2" href="#">About Us</a>
+          </li>
+
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle focus-ring focus-ring-warning text-light rounded py-2 px-3 mx-2 frist" href="#" 
+               id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Sushi Rolls</a></li>
+              <li><a class="dropdown-item" href="#">Nigiri</a></li>
+              <li><a class="dropdown-item" href="#">Sashimi</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Special Combos</a></li>
+              <li><a class="dropdown-item" href="#">Appetizers</a></li>
+              <li><a class="dropdown-item" href="#">Drinks</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link focus-ring focus-ring-warning rounded text-light py-2 px-3 mx-2" href="#">Contact Us</a>
+          </li>
+        </ul>
+
+        <!-- Search & Login -->
+        <form class="d-flex ms-3">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-warning" type="submit">Search</button>
+        </form>
+
+        <a href="#" class="btn btn-outline-warning ms-3 my-2" data-bs-toggle="modal" data-bs-target="#loginModal">
+          Log in
+        </a>
+
+        <!-- Modal -->
+        <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+
+              <div class="modal-header">
+                <h5 class="modal-title">Log in</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+
+              <div class="modal-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                  </div>
+
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="remember">
+                    <label class="form-check-label" for="remember">Remember me</label>
+                  </div>
+
+                  <button type="submit" class="btn btn-warning w-100">Log in</button>
+                </form>
+              </div><!-- /modal-body -->
+
+            </div><!-- /modal-content -->
+          </div><!-- /modal-dialog -->
+        </div><!-- /modal -->
+
+      </div><!-- /collapse -->
+    </div><!-- /container -->
+  </nav>
+</header>
+   <!-- ///////////////////////////////////header////////////////////////////////// -->
+<main>
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+   <div class="carousel-indicators justify-content-center mx-auto">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+   <!-- Slides -->
+<div class="carousel-inner my-auto">
+
+  <!-- Slide 1 -->
+  <div class="carousel-item active">
+    <img src="images/img1 (2).jpg" class="d-block w-100" alt="Sushi Rolls">
+     <div class="carousel-caption d-flex justify-content-center">
+      <div class="bg-dark-opacity-50 p-3 rounded w-75 border border-dark border-2 text-center">
+      <h5>SUSHI ROLLS</h5>
+      <p>Freshly rolled with the finest fish, rice & seaweed.</p>
+      <button class="btn btn-warning-opacity-5 btn-outline-warning">Call Us</button>
+    </div>
+  </div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="carousel-item">
+    <img src="images/img2.jpg" class="d-block w-100" alt="Nigiri">
+    <div class="carousel-caption d-flex justify-content-center">
+      <div class="bg-dark-opacity-50 p-3 rounded w-75 border border-dark border-2 text-center">
+      <h5>NIGIRI</h5>
+      <p>Delicate slices of fish served on seasoned rice.</p>
+      <button class="btn btn-warning-opacity-5 btn-outline-warning">Call Us</button>
+    </div>
+  </div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="carousel-item">
+    <img src="images/img3.jpg" class="d-block w-100" alt="Sashimi">
+    <div class="carousel-caption d-flex justify-content-center">
+      <div class="bg-dark-opacity-50 p-3 rounded w-75 border border-dark border-2 text-center">
+        <h5>SASHIMI</h5>
+        <p>Pure, fresh cuts of fish for the true sushi lover.</p>
+        <button class="btn btn-warning-opacity-5 btn-outline-warning">Call Us</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="carousel-item">
+    <img src="images/img4.jpg" class="d-block w-100" alt="Tempura">
+    <div class="carousel-caption d-flex justify-content-center">
+       <div class="bg-dark-opacity-50 p-3 rounded w-75 border border-dark border-2 text-center">
+      <h5>TEMPURA</h5>
+      <p>Crispy, golden-battered shrimp and vegetables.</p>
+      <button class="btn btn-warning-opacity-5 btn-outline-warning">Call Us</button>
+    </div>
+    </div>
+  </div>
+
+</div> <!-- End carousel-inner -->
+
+<!-- Controls -->
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+  <span class="visually-hidden">Previous</span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  <span class="visually-hidden">Next</span>
+</button>
+
+  
+  <!-- social-icons -->
+<div class="socials position-fixed top-50 d-flex flex-column">
+  <a href="#"><i class="fab fa-facebook-square text-warning my-2"></i></a>
+  <a href="#"><i class="fab fa-twitter-square text-warning my-2"></i></a>
+  <a href="#"><i class="fab fa-whatsapp-square text-warning my-2"></i></a>
+  <a href="#"><i class="fab fa-instagram-square text-warning my-2"></i></a>
+  <a href="#"><i class="fab fa-linkedin text-warning my-2"></i></a>
+</div><!-- /end social-icons -->
+</div>
+</main>
+<!-- //////////////////////////////Main////////////////////////////////////////////////////////////////// -->
+<section>
+
+  <!-- Section 1 -->
+  <div class="sec1 w-100 h-50 bg-dark">
+    <h3 class="text-warning p-3">Welcome</h3>
+    <p class="p-4 text-light">
+      Discover the art of Japanese dining with our freshly prepared sushi, crafted with passion and premium ingredients.
+      From classic rolls to chef’s specials, every bite is a taste of tradition and flavor.  
+    </p>
+    <button class="btn btn-warning mx-3 my-3">Explore Menu</button>
+  </div> <!-- End sec1 -->
+
+  <hr class="border-warning">
+
+  <!-- Section 2 -->
+  <div class="w-100 bg-black border-5" style="height: 150px;">
+    <h2 class="h2-sec1 text-light text-uppercase text-center bg-dark p-5">
+  Our Most Popular Sushi Dishes 🍣
+</h2>
+  </div> <!-- End Section 2 -->
+</section>
+ <!-- ///////////////////////////////////////////////// -->
+<!-- Section: Best Dishes -->
+<section>
+  <div class="accordion accordion-flush my-4" id="accordionFlushExample"> <!-- start accordion -->
+
+    <!-- Item 1 -->
+    <div class="accordion-item bg-dark"> <!-- start item 1 -->
+      <h2 class="accordion-header" id="flush-headingOne">
+        <button class="accordion-button collapsed bg-warning text-dark fw-bold shadow-none"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" aria-expanded="false"
+                aria-controls="flush-collapseOne">
+           Special Rolls
+        </button>
+      </h2>
+      <div id="flush-collapseOne" class="accordion-collapse collapse"
+           aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample"> <!-- start collapse 1 -->
+        <div class="accordion-body text-light">
+          Try our signature sushi rolls – Dragon Roll, California Roll, and Volcano Roll, made with the freshest ingredients.
+        </div> <!-- end accordion-body 1 -->
+      </div> <!-- end collapse 1 -->
+    </div> <!-- end item 1 -->
+
+    <!-- Item 2 -->
+    <div class="accordion-item bg-dark"> <!-- start item 2 -->
+      <h2 class="accordion-header" id="flush-headingTwo">
+        <button class="accordion-button collapsed bg-warning text-dark fw-bold shadow-none"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                aria-controls="flush-collapseTwo">
+           Fresh Nigiri
+        </button>
+      </h2>
+      <div id="flush-collapseTwo" class="accordion-collapse collapse"
+           aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample"> <!-- start collapse 2 -->
+        <div class="accordion-body text-light">
+          Taste our premium nigiri – salmon, tuna, and shrimp – served fresh and full of flavor.
+        </div> <!-- end accordion-body 2 -->
+      </div> <!-- end collapse 2 -->
+    </div> <!-- end item 2 -->
+
+    <!-- Item 3 -->
+    <div class="accordion-item bg-dark"> <!-- start item 3 -->
+      <h2 class="accordion-header" id="flush-headingThree">
+        <button class="accordion-button collapsed bg-warning text-dark fw-bold shadow-none"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree" aria-expanded="false"
+                aria-controls="flush-collapseThree">
+           Chef’s Favorites
+        </button>
+      </h2>
+      <div id="flush-collapseThree" class="accordion-collapse collapse"
+           aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample"> <!-- start collapse 3 -->
+        <div class="accordion-body text-light">
+          Enjoy the chef’s handpicked dishes like Spicy Tuna Tartare, Teriyaki Salmon, and Crispy Tempura.
+        </div> <!-- end accordion-body 3 -->
+      </div> <!-- end collapse 3 -->
+    </div> <!-- end item 3 -->
+  </div> <!-- end accordion -->
+  <hr>
+</section> <!-- end section -->
+<!-- ////////////////////////////////////////////////////// -->
+ <!-- secs translate -->
+<!-- Section 1 -->
+<section class="my-4 secs"> <!-- start section 1 -->
+  <div class="bg-dark text-light text-center py-4">
+    <h2 class="text-uppercase">Translate From Arabic to English</h2>
+  </div> <!-- end heading div -->
+
+  <div class="container py-3"> <!-- start container 1 -->
+    <h4 class="mb-3">
+      Write and translate 
+      <span class="text-warning">press here</span>
+    </h4>
+
+    <button class="btn btn-warning copyBtn">Copy</button>
+
+    <div class="copied-alert d-none mt-2">
+      <button class="btn btn-success btn-sm mx-5" disabled>Copied</button>
+    </div> <!-- end copied-alert -->
+
+    <!-- Modal -->
+    <div class="modal fade copyModal" tabindex="-1"> <!-- start modal 1 -->
+      <div class="modal-dialog modal-dialog"> <!-- start modal-dialog 1 -->
+        <div class="modal-content"> <!-- start modal-content 1 -->
+          <div class="modal-header bg-dark">
+            <h5 class="modal-title text-warning fw-bold">Restaurant</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div> <!-- end modal-header 1 -->
+          <div class="modal-body text-start fs-5 p-4">The message copied</div> <!-- end modal-body 1 -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-warning okBtn" data-bs-dismiss="modal">OK</button>
+          </div> <!-- end modal-footer 1 -->
+        </div> <!-- end modal-content 1 -->
+      </div> <!-- end modal-dialog 1 -->
+    </div> <!-- end modal 1 -->
+
+    <textarea class="form-control outputBox mt-3" rows="4">Translate here...</textarea>
+  </div> <!-- end container 1 -->
+</section> <!-- end section 1 -->
+<!-- ////////////////sec translate to English//////////////////// -->
+<hr>
+
+<!-- Section 2 -->
+<section class="my-4 secs"> <!-- start section 2 -->
+  <div class="bg-dark text-light text-center py-4">
+    <h2 class="text-uppercase">Translate From Arabic to French</h2>
+  </div> <!-- end heading div -->
+
+  <div class="container py-3"> <!-- start container 2 -->
+    <h4 class="mb-3">
+      Write and translate 
+      <span class="text-warning">press here</span>
+    </h4>
+
+    <button class="btn btn-warning copyBtn">Copy</button>
+
+    <div class="copied-alert d-none mt-2">
+      <button class="btn btn-success btn-sm mx-5" disabled>Copied</button>
+    </div> <!-- end copied-alert -->
+
+    <!-- Modal -->
+    <div class="modal fade copyModal" tabindex="-1"> <!-- start modal 2 -->
+      <div class="modal-dialog modal-dialog"> <!-- start modal-dialog 2 -->
+        <div class="modal-content"> <!-- start modal-content 2 -->
+          <div class="modal-header bg-dark">
+            <h5 class="modal-title text-warning fw-bold">Restaurant</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div> <!-- end modal-header 2 -->
+          <div class="modal-body text-start fs-5 p-4">The message copied</div> <!-- end modal-body 2 -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-warning okBtn" data-bs-dismiss="modal">OK</button>
+          </div> <!-- end modal-footer 2 -->
+        </div> <!-- end modal-content 2 -->
+      </div> <!-- end modal-dialog 2 -->
+    </div> <!-- end modal 2 -->
+
+    <textarea class="form-control outputBox mt-3" rows="4">Translate here...</textarea>
+  </div> <!-- end container 2 -->
+</section> <!-- end section 2 -->
+<!-- ///////////////////////sec translate to French/////////////////////////// -->
+<hr>
+
+<!-- Section 3 -->
+<section class="my-4 secs"> <!-- start section 3 -->
+  <div class="bg-dark text-light text-center py-4">
+    <h2 class="text-uppercase">Translate From Arabic to German</h2>
+  </div> <!-- end heading div -->
+
+  <div class="container py-3"> <!-- start container 3 -->
+    <h4 class="mb-3">
+      Write and translate 
+      <span class="text-warning">press here</span>
+    </h4>
+
+    <button class="btn btn-warning copyBtn">Copy</button>
+
+    <div class="copied-alert d-none mt-2">
+      <button class="btn btn-success btn-sm mx-5" disabled>Copied</button>
+    </div> <!-- end copied-alert -->
+
+    <!-- Modal -->
+    <div class="modal fade copyModal" tabindex="-1"> <!-- start modal 3 -->
+      <div class="modal-dialog modal-dialog"> <!-- start modal-dialog 3 -->
+        <div class="modal-content"> <!-- start modal-content 3 -->
+          <div class="modal-header bg-dark">
+            <h5 class="modal-title text-warning fw-bold">Restaurant</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div> <!-- end modal-header 3 -->
+          <div class="modal-body text-start fs-5 p-4">The message copied</div> <!-- end modal-body 3 -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-warning okBtn" data-bs-dismiss="modal">OK</button>
+          </div> <!-- end modal-footer 3 -->
+        </div> <!-- end modal-content 3 -->
+      </div> <!-- end modal-dialog 3 -->
+    </div> <!-- end modal 3 -->
+
+    <textarea class="form-control outputBox mt-3" rows="4">Translate here...</textarea>
+  </div> <!-- end container 3 -->
+</section> <!-- end section 3 -->
+
+<!-- ///////////////////////sec translate to Germen//////////////////// -->
+<section>
+  <div class="scrolling-bg my-5 ">
+ </div>
+    </section>
+  <!-- ////////scrolling-bg1///////// -->
+ <section>
+  <div class="container py-5"><!-- container open -->
+    <div class="row g-4"><!-- row open -->
+
+      <!-- Card 1: California Roll -->
+      <div class="col-md-4"><!-- col 1 open -->
+        <div class="card shadow-lg custom-card"><!-- card open -->
+          <img src="images/type1.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="California Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">California Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              A popular roll made with crab, avocado, and cucumber – perfect for beginners.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 1 -->
+
+      <!-- Card 2: Nigiri -->
+      <div class="col-md-4"><!-- col 2 open -->
+        <div class="card shadow-lg custom-card"><!-- card open -->
+          <img src="images/type2.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Nigiri Sushi">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Nigiri</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              Fresh slices of fish served over seasoned rice, simple and authentic.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 2 -->
+
+      <!-- Card 3: Sashimi -->
+      <div class="col-md-4"><!-- col 3 open -->
+        <div class="card shadow-lg custom-card"><!-- card open -->
+          <img src="images/type3.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Sashimi">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Sashimi</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              Thinly sliced raw fish, known for its pure taste and freshness.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 3 -->
+
+      <!-- Card 4: Tempura Roll -->
+      <div class="col-md-4"><!-- col 4 open -->
+        <div class="card shadow-lg custom-card my-4"><!-- card open -->
+          <img src="images/type4.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Tempura Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Tempura Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              Crispy shrimp tempura wrapped with rice and seaweed, a crunchy delight.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 4 -->
+
+      <!-- Card 5: Dragon Roll -->
+      <div class="col-md-4"><!-- col 5 open -->
+        <div class="card shadow-lg custom-card my-4"><!-- card open -->
+          <img src="images/type5.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Dragon Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Dragon Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              Rolled with eel, cucumber, and topped with avocado – dragon-like design.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 5 -->
+
+      <!-- Card 6: Tuna Roll -->
+      <div class="col-md-4"><!-- col 6 open -->
+        <div class="card shadow-lg custom-card my-4"><!-- card open -->
+          <img src="images/type6.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Tuna Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Tuna Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              Fresh tuna wrapped with rice and nori, a sushi classic.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 6 -->
+
+    </div><!-- end row -->
+
+    <!-- Extra row for more sushi types -->
+    <div class="row justify-content-center gap-5 my-5"><!-- extra row open -->
+
+      <!-- Card 7: Salmon Roll -->
+      <div class="col-md-4"><!-- col 7 open -->
+        <div class="card shadow-lg custom-card"><!-- card open -->
+          <img src="images/type7.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Salmon Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Salmon Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              A delicious roll filled with fresh salmon and avocado.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 7 -->
+
+      <!-- Card 8: Rainbow Roll -->
+      <div class="col-md-4"><!-- col 8 open -->
+        <div class="card shadow-lg custom-card"><!-- card open -->
+          <img src="images/type8.jpg" class="card-img-top" style="width: 90%; margin: auto;" alt="Rainbow Roll">
+          <div class="card-body"><!-- card-body open -->
+            <h5 class="card-title text-uppercase text-start">Rainbow Roll</h5>
+            <div class="text-end mb-3">
+              <a href="#" class="btn btn-warning rounded-pill p-2 w-50">Show</a>
+            </div>
+            <p class="card-text text-start">
+              A colorful mix of tuna, salmon, and avocado on top of a California roll.
+            </p>
+          </div><!-- end card-body -->
+        </div><!-- end card -->
+      </div><!-- end col 8 -->
+    </div><!-- end extra row -->
+  </div><!-- end container -->
+</section><!-- end section -->
+  <!-- ////////////////////////////////////////////scrolling-bg2////////////////////////////////////// -->
+   <section>
+    </div>
+    <div class="scrolling-bg my-5">
+ </div>
+</section>
+
+<!-- //////////////////////////////////////// thanks /////////////////////////////////////////////////////////////////// -->
+ 
+ <section class="my-5" style="height:600px;">
+  <div class="h-25 d-flex align-items-center justify-content-center bg-dark">
+    <h2 class="text-center text-warning text-uppercase m-0">thanks for</h2>
+  </div>
+</section>
+<!-- ///////////////////////////////////// -->
+ <section>
+<div class="container thanks mb-5 ">
+  <div class="row g-4 justify-content-center">
+<div class="row g-4">
+
+  <!-- Card 1 -->
+  <div class="col-12 col-md-4">
+    <div class="card text-white thanks-card">
+      <img src="images/chef1.jpg" class="card-img" alt="bg1">
+      <div class="card-img-overlay d-flex flex-column justify-content-between p-3" style="background: rgba(0,0,0,0.7); border-radius: .8rem;">
+        
+      
+        <small class="fst-italic p-1">All Thanks And Appreciation</small>
+         <small><i class="bi bi-clock"></i> June 22, 2013</small>
+        
+  
+        <div class="d-flex align-items-center mt-auto">
+          <img src="images/chef1.jpg" 
+               class="rounded-pill border border-2 border-white me-3 mb-0"
+               width="100" height="140" alt="user1">
+               </div>
+          <div>
+            <p class="fw-bold mb-0 mt-2">Chef Kenji Nakamura </p>
+            <p class="mb-1">Seafood Specialist</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="col-12 col-md-4">
+    <div class="card text-white thanks-card">
+      <img src="images/chef2.jpg" class="card-img" alt="bg2">
+      <div class="card-img-overlay d-flex flex-column justify-content-between p-3" style="background: rgba(0,0,0,0.7); border-radius: .8rem;">
+        <small class="fst-italic p-1">All Thanks And Appreciation</small>
+         <small><i class="bi bi-clock"></i> June 22, 2005</small>
+
+        <div class="d-flex align-items-center mt-auto">
+          <img src="images/chef2.jpg" 
+               class="rounded-pill border border-2 border-white me-3 mb-0"
+               width="100" height="140" alt="user1">
+               </div>
+          <div>
+            <p class="fw-bold mb-0 mt-2">Chef Aiko Sato </p>
+            <p class="mb-1">Creative Sushi Artist</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="col-12 col-md-4">
+    <div class="card text-white thanks-card rounded-3" >
+      <img src="images/chef3.jpg" class="card-img" alt="bg3">
+      <div class="card-img-overlay d-flex flex-column justify-content-between p-3" style="background: rgba(0,0,0,0.7); border-radius: .8rem;">
+
+        <small class="fst-italic p-1">All Thanks And Appreciation</small>
+         <small><i class="bi bi-clock"></i> June 22, 2015</small>
+ 
+        <div class="d-flex align-items-center mt-auto">
+          <img src="images/chef3.jpg" 
+               class="rounded-pill border border-2 border-white me-3 mb-0"
+               width="100" height="140" alt="user1">
+               </div>
+          <div>
+            <p class="fw-bold mb-0 mt-2">Chef Hiro Tanaka </p>
+            <p class="mb-1"> Master Sushi Chef</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</div> 
+<!-- ////////////////////////////////////////////////////////// -->
+<section class="container my-5">
+  <h2 class="text-uppercase text-center text-warning my-5 p-5 fw-bold">Restaurant news</h2>
+  <div class="row align-items-center shadow p-3 bg-white rounded mb-5 my-5">
+    <!-- Image -->
+    <div class="col-md-6 mb-3 mb-md-0">
+      <img src="images/news1.jpg"
+           class="img-fluid rounded w-100 d-none d-md-block"
+           style="object-fit: cover; height: 100%; clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);"
+           alt="Sushi Image">
+      <img src="images/news1.jpg" class="img-fluid rounded w-100 d-block d-md-none" alt="Sushi Image">
+    </div> <!-- End Image -->
+
+    <!-- Text -->
+    <div class="col-md-6">
+      <h3 class="fw-bold text-secondary">Salmon Sushi</h3>
+      <div class="progress mb-2" style="height: 4px; max-width: 200px;">
+        <div class="progress-bar bg-warning animate-bar" style="width: 0%;"></div>
+      </div>
+      <p class="text-muted">Fresh & Juicy</p>
+      <p>Delicious salmon sushi made with premium fish slices, perfect for sushi lovers.</p>
+      <div class="d-flex gap-2 flex-wrap mt-5">
+        <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+        <button class="btn btn-outline-dark btn-sm">⏱ 43 mins</button>
+        <button class="btn btn-warning btn-sm">▶ Play Episode</button>
+      </div>
+    </div> <!-- End Text -->
+  </div> <!-- End Row 1 -->
+
+
+  <!-- Row 2 -->
+  <div class="row align-items-center shadow p-3 bg-white rounded mb-5 flex-md-row-reverse">
+    <!-- Image -->
+    <div class="col-md-6 mb-3 mb-md-0">
+      <img src="images/news2.jpg"
+           class="img-fluid rounded w-100 d-none d-md-block"
+           style="object-fit: cover; height: 100%; clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);"
+           alt="Sushi Image">
+      <img src="images/news2.jpg" class="img-fluid rounded w-100 d-block d-md-none" alt="Sushi Image">
+    </div> <!-- End Image -->
+
+    <!-- Text -->
+    <div class="col-md-6 text-md-start">
+      <h3 class="fw-bold text-secondary">Tuna Roll</h3>
+      <div class="progress mb-2" style="height: 4px; max-width: 200px;">
+        <div class="progress-bar bg-warning animate-bar" style="width: 0%;"></div>
+      </div>
+      <p class="text-muted">Classic Taste</p>
+      <p>Traditional tuna roll wrapped in seaweed and rice, with authentic Japanese flavor.</p>
+      <div class="d-flex gap-2 flex-wrap mt-5">
+        <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+        <button class="btn btn-outline-dark btn-sm">⏱ 43 mins</button>
+        <button class="btn btn-warning btn-sm">▶ Play Episode</button>
+      </div>
+    </div> <!-- End Text -->
+  </div> <!-- End Row 2 -->
+
+
+  <!-- Row 3 -->
+  <div class="row align-items-center shadow p-3 bg-white rounded mb-5">
+    <!-- Image -->
+    <div class="col-md-6 mb-3 mb-md-0">
+      <img src="images/news3jpg.jpg"
+           class="img-fluid rounded w-100 d-none d-md-block"
+           style="object-fit: cover; height: 100%; clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);"
+           alt="Sushi Image">
+      <img src="images/news3jpg.jpg" class="img-fluid rounded w-100 d-block d-md-none" alt="Sushi Image">
+    </div> <!-- End Image -->
+
+    <!-- Text -->
+    <div class="col-md-6">
+      <h3 class="fw-bold text-secondary">Shrimp Sushi</h3>
+      <div class="progress mb-2" style="height: 4px; max-width: 200px;">
+        <div class="progress-bar bg-warning animate-bar" style="width: 0%;"></div>
+      </div>
+      <p class="text-muted">Special Dish</p>
+      <p>Shrimp sushi topped with creamy sauce, a favorite choice for seafood fans.</p>
+      <div class="d-flex gap-2 flex-wrap mt-5">
+        <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+        <button class="btn btn-outline-dark btn-sm">⏱ 43 mins</button>
+        <button class="btn btn-warning btn-sm">▶ Play Episode</button>
+      </div>
+    </div> <!-- End Text -->
+  </div> <!-- End Row 3 -->
+
+
+  <!-- Row 4 -->
+  <div class="row align-items-center shadow p-3 bg-white rounded flex-md-row-reverse">
+    <!-- Image -->
+    <div class="col-md-6 mb-3 mb-md-0">
+      <img src="images/news4jpg.jpg"
+           class="img-fluid rounded w-100 d-none d-md-block"
+           style="object-fit: cover; height: 100%; clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);"
+           alt="Sushi Image">
+      <img src="images/news4jpg.jpg" class="img-fluid rounded w-100 d-block d-md-none" alt="Sushi Image">
+    </div> <!-- End Image -->
+
+    <!-- Text -->
+    <div class="col-md-6 text-md-start">
+      <h3 class="fw-bold text-secondary">Avocado Roll</h3>
+      <div class="progress mb-2" style="height: 4px; max-width: 200px;">
+        <div class="progress-bar bg-warning animate-bar" style="width: 0%;"></div>
+      </div>
+      <p class="text-muted">Healthy & Fresh</p>
+      <p>Fresh avocado roll full of nutrients, perfect for vegetarians and sushi lovers alike.</p>
+      <div class="d-flex gap-2 flex-wrap mt-5">
+        <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+        <button class="btn btn-outline-dark btn-sm">⏱ 43 mins</button>
+        <button class="btn btn-warning btn-sm">▶ Play Episode</button>
+      </div>
+    </div> <!-- End Text -->
+  </div> <!-- End Row 4 -->
+</section>
+
+<!-- ////////////////////////////// social media//////////////////////// -->
+<section>
+ <div class="container py-5"><!-- container open -->
+  <div class="row g-4"><!-- row open -->
+
+    <!-- WhatsApp -->
+    <div class="col-10 col-sm-6 col-md-3 mx-auto"><!-- col open -->
+      <div class="card text-center shadow h-100 border-2 border-warning">
+        <div class="card-body d-flex flex-column align-items-center">
+          <h5 class="card-title mb-3">Subscribe Now</h5>
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" 
+               alt="WhatsApp" class="img-fluid mb-3" style="width:80px;">
+          <a href="#" class="btn btn-link mt-auto text-warning">Go To Link</a>
+        </div>
+      </div>
+    </div><!-- col close -->
+
+    <!-- Instagram -->
+    <div class="col-10 col-sm-6 col-md-3 mx-auto">
+      <div class="card text-center shadow h-100 border-2 border-warning">
+        <div class="card-body d-flex flex-column align-items-center">
+          <h5 class="card-title mb-3">Subscribe Now</h5>
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+               alt="Instagram" class="img-fluid mb-3" style="width:80px;">
+          <a href="#" class="btn btn-link mt-auto text-warning">Go To Link</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="col-10 col-sm-6 col-md-3 mx-auto">
+      <div class="card text-center shadow h-100 border-2 border-warning">
+        <div class="card-body d-flex flex-column align-items-center">
+          <h5 class="card-title mb-3">Subscribe Now</h5>
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+               alt="LinkedIn" class="img-fluid mb-3" style="width:80px;">
+          <a href="#" class="btn btn-link mt-auto text-warning">Go To Link</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Twitter -->
+    <div class="col-10 col-sm-6 col-md-3 mx-auto">
+      <div class="card text-center shadow h-100 border-2 border-warning">
+        <div class="card-body d-flex flex-column align-items-center">
+          <h5 class="card-title mb-3">Subscribe Now</h5>
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" 
+               alt="Twitter" class="img-fluid mb-3" style="width:60px;">
+          <a href="#" class="btn btn-link mt-auto text-warning">Go To Link</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- row close -->
+ </div><!-- container close -->
+</section>
+
+<!-- ///////////////////////////////////////// -->
+<!--  Footer -- -->
+<footer class="bg-dark text-light pt-5 pb-3 mt-5 container-fluid w-100"><!-- footer open -->
+  <div class=" container-fluid w-100"><!-- container open -->
+    <hr class="bg-warning">
+    <div class="row"><!-- row open -->
+   
+      <!-- Column 1 -->
+      <div class="col-12 col-md-4 d-flex flex-column align-items-center text-center mb-4"><!-- col-1 open -->
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center order-1 order-md-1 mb-3 my-4"><!-- logo & title open -->
+          <img src="images/logo.png"
+               alt="Logo" style="width:150px; height:75px;" class="me-md-2 mb-2 mb-md-0">
+          <h6 class="fw-bold mb-0">Good Company</h6>
+        </div><!-- logo & title close -->
+
+        <div class="order-2 order-md-3"><!-- contact info open -->
+          <p class="mb-2">Tel : 000-000-00D</p>
+          <p class="mb-2">Address : EGYPT</p>
+          <p class="mb-0">Fax : 000-000-000</p>
+        </div><!-- contact info close -->
+
+        <hr class="border-light w-100 d-md-none order-3">
+      </div><!-- col-1 close -->
+
+      <!-- Column 2 -->
+      <div class="col-12 col-md-4 d-flex flex-column align-items-center text-center mb-4"><!-- col-2 open -->
+
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center order-1 order-md-1 mb-3 my-4"><!-- logo & title open -->
+          <img src="images/logo.png"
+               alt="Logo" style="width:150px; height:75px;" class="me-md-2 mb-2 mb-md-0">
+          <h6 class="fw-bold mb-0">Important Links</h6>
+        </div><!-- logo & title close -->
+
+        <div class="order-2 order-md-3"><!-- links open -->
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#" class="text-warning text-decoration-none">Visit Us</a></li>
+            <li class="mb-2"><a href="#" class="text-warning text-decoration-none">Take A Look</a></li>
+            <li><a href="#" class="text-warning text-decoration-none">Your Health Is More Important</a></li>
+          </ul>
+        </div><!-- links close -->
+
+        <hr class="border-light w-100 d-md-none order-3">
+      </div><!-- col-2 close -->
+
+      <!-- Column 3 -->
+      <div class="col-12 col-md-4 d-flex flex-column align-items-center text-center mb-4"><!-- col-3 open -->
+
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center order-1 order-md-1 mb-3 my-4"><!-- logo & title open -->
+          <img src="images/logo.png"
+               alt="Logo" style="width:150px; height:75px;" class="me-md-2 mb-2 mb-md-0">
+          <h6 class="fw-bold mb-0">Vision</h6>
+        </div><!-- logo & title close -->
+
+        <div class="order-2 order-md-3"><!-- vision links open -->
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Services For All</a></li>
+            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Provide Best Services</a></li>
+            <li><a href="#" class="text-light text-decoration-none">You Will Be Better Than Before</a></li>
+          </ul>
+        </div><!-- vision links close -->
+
+        <hr class="border-light w-100 d-md-none order-3">
+      </div><!-- col-3 close -->
+    </div><!-- row close -->
+
+    <hr class="bg-warning">
+
+    <div class="row"><!-- bottom row open -->
+      <div class="col text-center"><!-- col open -->
+        <p class="mb-0 text-warning text-uppercase">© 2025 FoodExpress. All Rights Reserved. Designed By nasra mohamed atiaa</p>
+      </div><!-- col close -->
+    </div><!-- bottom row close -->
+  </div><!-- container close -->
+</footer><!-- footer close -->
+
+
+
+ <script src="js/script.js"></script>
+ <script src="js/bootstrap.min.js"></script>
+    <!-- jQuery library -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+<!-- Popper JS -->
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
